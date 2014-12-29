@@ -1,3 +1,4 @@
-Welcome to the FileMaker-website-cache-loader wiki!
+_**Please Note:**_
+_This project does not involve any of the native FileMaker web technologies like FileMaker Custom Web Publishing (CWP), FileMaker Instant Web Publishing (IWP) or FileMaker WebDirect. This is about a FileMaker solution designed to prime/load the cache of a dynamic website in order to improve performance._
 
-[FloristWare](www.floristware.com)
+FileMaker solution designed to prime the server cache of a dynamic website by visiting all of the pages contained in a list of xml site maps (one FileMaker solution file is capable of priming the caches of multiple websites on multiple servers). More information on the inspiration for the project can be found [here](http://www.markandersononline.com/details/website-cache-load-prime-filemaker/).
