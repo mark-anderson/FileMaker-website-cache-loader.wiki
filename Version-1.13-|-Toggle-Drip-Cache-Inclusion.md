@@ -1,0 +1,3 @@
+This change added a new boolean field to the sites table. It tracks whether the site should be included (1) or not included (0) when looping through during the drip cache process.
+
+If the drip cache script encounters a 1 it will call the drip cache specific site script, which retrieves the xml site map and loops through all of the pages, loading/caching each in turn. If instead it encounters a zero it skips the site cache subscript.
