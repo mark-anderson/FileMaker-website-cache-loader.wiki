@@ -1,0 +1,3 @@
+This version added the ability to export all of the urls that have been collected. This is not site specific – it is a dump of all the urls currently held in the solution.
+
+It uses the FileMaker Go To Related Records to show all of the records in the URLs table, sorts them by url (groups them by domain, and almost certainly putting the index/home page at that top) and then uses the native export feature.
